@@ -55,3 +55,9 @@ Para ejecutar la prueba de navegador, instala Chromium con `npx playwright insta
 ## Límites de precisión
 
 La reconstrucción no usa un levantamiento oficial ni una planilla de venta. La numeración, filas, dimensiones de gradas, ubicación de asientos, rejas, accesos y entorno son aproximaciones. Una posición de galería indica un punto de vista de pie. Las imágenes del modelo sirven para comparar posiciones y no garantizan la visibilidad o el acceso de una entrada determinada. La iluminación nocturna es simulada.
+
+## Luz del partido y alrededores
+
+El simulador calcula la posición solar con SunCalc y la hora civil de Chile. Su eje de cancha utiliza una orientación cartográfica aproximada de 17,6° respecto al norte geográfico. La exposición individual cruza la geometría de la escena a la altura de ojos. Dos proyectores de referencia aportan sombras y el resto completa la cobertura visual. La intensidad es ilustrativa. [Cancha en OpenStreetMap](https://www.openstreetmap.org/way/90525641).
+
+El entorno conserva el trazado de Maipú y Santo Domingo y diferencia veredas de acceso, cruces y frentes inmediatos de forma orientativa. Las posiciones de pie conservan la altura de observación que corresponde a las galerías. [Cartografía de referencia](https://www.openstreetmap.org/way/90525641).
