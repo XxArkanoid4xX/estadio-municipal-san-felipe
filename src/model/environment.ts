@@ -51,6 +51,13 @@ export function buildEnvironment() {
   for (const x of [56.75, 70.15]) ground.box([x, -.068, 0], [1.71, .10, 346], '#b7aba0');
   for (const z of [-73.1, -65.8, 67.4, 77.0]) ground.box([2, -.068, z], [125, .10, 1.24], '#c1ad9b');
   for (let z = -165; z <= 165; z += 7.8) ground.box([63.6, -.065, z], [.125, .013, 2.75], '#c6bd9e');
+  // Meeting of the access on Maipú with the Santo Domingo walkway.
+  ground.box([54.6, -.028, 6.4], [5.9, .13, 27], '#c1ab8f');
+  ground.box([51.5, .023, 6.4], [1.35, .09, 27], '#aaa083');
+  for (const base of [7.1, 63.8]) {
+    for (let i = -4; i <= 4; i++) ground.box([63.35 + i * 1.14, -.064, base], [.47,.013,2.8], '#e0d0b1');
+  }
+  for (let i = -4; i <= 4; i++) ground.box([44.4, -.067, 72.25 + i * .75], [3.55,.013,.32], '#e0d0b1');
   ground.box([-86, -.11, 45], [37, .15, 39], '#7f885b');
   town.box([82.5, 2.6, -2.1], [16, 5.2, 39], '#c6b8a2');
   town.box([82.5, 5.45, -2.1], [16.75, .5, 39.6], '#607d97');
